@@ -1,0 +1,20 @@
+{
+  "name": "catt",
+  "package": "catt",
+  "version": "1.0.0",
+  "title": "مكتبة catt — مكتبة catt للغة APL للغة APL",
+  "description": "مكتبة catt للغة APL. كلمات عربية للغة APL تلف حزمة catt.",
+  "entry": "catt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "catt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "catt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-catt"
+}
