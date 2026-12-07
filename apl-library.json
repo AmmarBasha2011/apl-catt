@@ -2,7 +2,7 @@
   "name": "catt",
   "package": "catt",
   "version": "1.0.0",
-  "title": "مكتبة catt — مكتبة catt للغة APL للغة APL",
+  "title": "مكتبة catt للغة APL",
   "description": "مكتبة catt للغة APL. كلمات عربية للغة APL تلف حزمة catt.",
   "entry": "catt_funcs.py",
   "license": "PSF-2.0",
